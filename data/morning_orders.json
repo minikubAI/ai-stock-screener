@@ -1,6 +1,23 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-12-01",
   "signal": "NORMAL",
   "budget_ratio": 1.0,
-  "orders": []
+  "orders": [
+    {
+      "ticker": "3010",
+      "name": "ポラリス・ホールディ",
+      "shares": 9,
+      "price": 189,
+      "cost": 1701,
+      "category": "core"
+    },
+    {
+      "ticker": "2323",
+      "name": "ｆｏｎｆｕｎ",
+      "shares": 9,
+      "price": 256,
+      "cost": 2304,
+      "category": "satellite_a"
+    }
+  ]
 }
