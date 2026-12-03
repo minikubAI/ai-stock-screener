@@ -1,23 +1,15 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "signal": "BUY",
   "budget_ratio": 1.0,
   "orders": [
     {
       "ticker": "3010",
       "name": "ポラリス・ホールディ",
-      "shares": 4,
+      "shares": 2,
       "price": 189,
-      "cost": 756,
+      "cost": 378,
       "category": "core"
-    },
-    {
-      "ticker": "168A",
-      "name": "イタミアート",
-      "shares": 1,
-      "price": 980,
-      "cost": 980,
-      "category": "satellite_a"
     }
   ]
 }
