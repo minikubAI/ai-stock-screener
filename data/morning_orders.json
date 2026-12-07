@@ -1,15 +1,31 @@
 {
-  "date": "2026-12-04",
-  "signal": "BUY",
+  "date": "2026-12-08",
+  "signal": "NORMAL",
   "budget_ratio": 1.0,
   "orders": [
     {
       "ticker": "3010",
       "name": "ポラリス・ホールディ",
-      "shares": 2,
-      "price": 189,
-      "cost": 378,
+      "shares": 9,
+      "price": 191,
+      "cost": 1719,
       "category": "core"
+    },
+    {
+      "ticker": "160A",
+      "name": "アズパートナーズ",
+      "shares": 1,
+      "price": 1867,
+      "cost": 1867,
+      "category": "core"
+    },
+    {
+      "ticker": "2323",
+      "name": "ｆｏｎｆｕｎ",
+      "shares": 9,
+      "price": 274,
+      "cost": 2466,
+      "category": "satellite_a"
     }
   ]
 }

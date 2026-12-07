@@ -10,14 +10,14 @@
     "path": "stocks/160A.html"
   },
   {
-    "ticker": "1814",
-    "name": "大末建設",
-    "path": "stocks/1814.html"
-  },
-  {
     "ticker": "3640",
     "name": "電算",
     "path": "stocks/3640.html"
+  },
+  {
+    "ticker": "7836",
+    "name": "アビックス",
+    "path": "stocks/7836.html"
   },
   {
     "ticker": "1764",
@@ -55,14 +55,14 @@
     "path": "stocks/2304.html"
   },
   {
-    "ticker": "1847",
-    "name": "イチケン",
-    "path": "stocks/1847.html"
-  },
-  {
     "ticker": "211A",
     "name": "カドス・コーポレーション",
     "path": "stocks/211A.html"
+  },
+  {
+    "ticker": "1847",
+    "name": "イチケン",
+    "path": "stocks/1847.html"
   },
   {
     "ticker": "6505",
@@ -85,19 +85,24 @@
     "path": "stocks/1379.html"
   },
   {
-    "ticker": "1964",
-    "name": "中外炉工業",
-    "path": "stocks/1964.html"
-  },
-  {
     "ticker": "2924",
     "name": "イフジ産業",
     "path": "stocks/2924.html"
   },
   {
-    "ticker": "1434",
-    "name": "ＪＥＳＣＯホールディングス",
-    "path": "stocks/1434.html"
+    "ticker": "1964",
+    "name": "中外炉工業",
+    "path": "stocks/1964.html"
+  },
+  {
+    "ticker": "2117",
+    "name": "ウェルネオシュガー",
+    "path": "stocks/2117.html"
+  },
+  {
+    "ticker": "1814",
+    "name": "大末建設",
+    "path": "stocks/1814.html"
   },
   {
     "ticker": "2323",
@@ -143,10 +148,5 @@
     "ticker": "168A",
     "name": "イタミアート",
     "path": "stocks/168A.html"
-  },
-  {
-    "ticker": "166A",
-    "name": "タスキホールディングス",
-    "path": "stocks/166A.html"
   }
 ]
