@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "signal": "NORMAL",
   "budget_ratio": 1.0,
   "orders": [
@@ -10,14 +10,6 @@
       "price": 191,
       "cost": 191,
       "category": "core"
-    },
-    {
-      "ticker": "2323",
-      "name": "ｆｏｎｆｕｎ",
-      "shares": 1,
-      "price": 274,
-      "cost": 274,
-      "category": "satellite_a"
     }
   ]
 }

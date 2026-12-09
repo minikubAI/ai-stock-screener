@@ -50,14 +50,14 @@
     "path": "stocks/5110.html"
   },
   {
-    "ticker": "211A",
-    "name": "カドス・コーポレーション",
-    "path": "stocks/211A.html"
-  },
-  {
     "ticker": "2304",
     "name": "ＣＳＳホールディングス",
     "path": "stocks/2304.html"
+  },
+  {
+    "ticker": "211A",
+    "name": "カドス・コーポレーション",
+    "path": "stocks/211A.html"
   },
   {
     "ticker": "1847",
@@ -98,6 +98,11 @@
     "ticker": "1434",
     "name": "ＪＥＳＣＯホールディングス",
     "path": "stocks/1434.html"
+  },
+  {
+    "ticker": "168A",
+    "name": "イタミアート",
+    "path": "stocks/168A.html"
   },
   {
     "ticker": "1814",
@@ -143,10 +148,5 @@
     "ticker": "8136",
     "name": "サンリオ",
     "path": "stocks/8136.html"
-  },
-  {
-    "ticker": "168A",
-    "name": "イタミアート",
-    "path": "stocks/168A.html"
   }
 ]
