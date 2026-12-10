@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "signal": "NORMAL",
   "budget_ratio": 1.0,
   "orders": [
@@ -10,6 +10,14 @@
       "price": 191,
       "cost": 191,
       "category": "core"
+    },
+    {
+      "ticker": "247A",
+      "name": "Ａｉロボティクス",
+      "shares": 10,
+      "price": 385,
+      "cost": 3850,
+      "category": "satellite_b"
     }
   ]
 }
