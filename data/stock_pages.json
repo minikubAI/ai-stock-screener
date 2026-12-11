@@ -100,6 +100,11 @@
     "path": "stocks/1434.html"
   },
   {
+    "ticker": "1814",
+    "name": "大末建設",
+    "path": "stocks/1814.html"
+  },
+  {
     "ticker": "2323",
     "name": "ｆｏｎｆｕｎ",
     "path": "stocks/2323.html"
@@ -120,6 +125,16 @@
     "path": "stocks/277A.html"
   },
   {
+    "ticker": "2983",
+    "name": "アールプランナー",
+    "path": "stocks/2983.html"
+  },
+  {
+    "ticker": "3494",
+    "name": "マリオン",
+    "path": "stocks/3494.html"
+  },
+  {
     "ticker": "7162",
     "name": "アストマックス",
     "path": "stocks/7162.html"
@@ -128,21 +143,6 @@
     "ticker": "8136",
     "name": "サンリオ",
     "path": "stocks/8136.html"
-  },
-  {
-    "ticker": "1814",
-    "name": "大末建設",
-    "path": "stocks/1814.html"
-  },
-  {
-    "ticker": "3494",
-    "name": "マリオン",
-    "path": "stocks/3494.html"
-  },
-  {
-    "ticker": "2983",
-    "name": "アールプランナー",
-    "path": "stocks/2983.html"
   },
   {
     "ticker": "168A",
