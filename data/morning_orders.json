@@ -1,23 +1,31 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "signal": "NORMAL",
   "budget_ratio": 1.0,
   "orders": [
     {
-      "ticker": "3010",
-      "name": "ポラリス・ホールディ",
+      "ticker": "160A",
+      "name": "アズパートナーズ",
       "shares": 1,
-      "price": 191,
-      "cost": 191,
+      "price": 1858,
+      "cost": 1858,
       "category": "core"
     },
     {
-      "ticker": "247A",
-      "name": "Ａｉロボティクス",
-      "shares": 10,
-      "price": 385,
-      "cost": 3850,
-      "category": "satellite_b"
+      "ticker": "3010",
+      "name": "ポラリス・ホールディ",
+      "shares": 9,
+      "price": 195,
+      "cost": 1755,
+      "category": "core"
+    },
+    {
+      "ticker": "2323",
+      "name": "ｆｏｎｆｕｎ",
+      "shares": 8,
+      "price": 278,
+      "cost": 2224,
+      "category": "satellite_a"
     }
   ]
 }
