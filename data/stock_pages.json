@@ -45,24 +45,24 @@
     "path": "stocks/2288.html"
   },
   {
-    "ticker": "2304",
-    "name": "ＣＳＳホールディングス",
-    "path": "stocks/2304.html"
-  },
-  {
     "ticker": "5110",
     "name": "住友ゴム工業",
     "path": "stocks/5110.html"
   },
   {
-    "ticker": "211A",
-    "name": "カドス・コーポレーション",
-    "path": "stocks/211A.html"
+    "ticker": "2304",
+    "name": "ＣＳＳホールディングス",
+    "path": "stocks/2304.html"
   },
   {
     "ticker": "1847",
     "name": "イチケン",
     "path": "stocks/1847.html"
+  },
+  {
+    "ticker": "211A",
+    "name": "カドス・コーポレーション",
+    "path": "stocks/211A.html"
   },
   {
     "ticker": "6505",

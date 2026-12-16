@@ -2,22 +2,5 @@
   "date": "2026-12-16",
   "signal": "NORMAL",
   "budget_ratio": 1.0,
-  "orders": [
-    {
-      "ticker": "3010",
-      "name": "ポラリス・ホールディ",
-      "shares": 2,
-      "price": 195,
-      "cost": 390,
-      "category": "core"
-    },
-    {
-      "ticker": "247A",
-      "name": "Ａｉロボティクス",
-      "shares": 5,
-      "price": 348,
-      "cost": 1740,
-      "category": "satellite_b"
-    }
-  ]
+  "orders": []
 }
