@@ -100,6 +100,11 @@
     "path": "stocks/1434.html"
   },
   {
+    "ticker": "168A",
+    "name": "イタミアート",
+    "path": "stocks/168A.html"
+  },
+  {
     "ticker": "1814",
     "name": "大末建設",
     "path": "stocks/1814.html"
@@ -143,10 +148,5 @@
     "ticker": "8136",
     "name": "サンリオ",
     "path": "stocks/8136.html"
-  },
-  {
-    "ticker": "168A",
-    "name": "イタミアート",
-    "path": "stocks/168A.html"
   }
 ]
