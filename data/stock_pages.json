@@ -85,14 +85,14 @@
     "path": "stocks/1379.html"
   },
   {
-    "ticker": "1964",
-    "name": "中外炉工業",
-    "path": "stocks/1964.html"
-  },
-  {
     "ticker": "2924",
     "name": "イフジ産業",
     "path": "stocks/2924.html"
+  },
+  {
+    "ticker": "1964",
+    "name": "中外炉工業",
+    "path": "stocks/1964.html"
   },
   {
     "ticker": "1434",
