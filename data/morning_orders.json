@@ -1,15 +1,23 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "signal": "BUY",
   "budget_ratio": 1.0,
   "orders": [
     {
       "ticker": "3010",
       "name": "ポラリス・ホールディ",
-      "shares": 2,
+      "shares": 1,
       "price": 195,
-      "cost": 390,
+      "cost": 195,
       "category": "core"
+    },
+    {
+      "ticker": "166A",
+      "name": "タスキホールディング",
+      "shares": 2,
+      "price": 971,
+      "cost": 1942,
+      "category": "satellite_b"
     }
   ]
 }
