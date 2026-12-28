@@ -1,23 +1,39 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "signal": "BUY",
   "budget_ratio": 1.0,
   "orders": [
     {
+      "ticker": "160A",
+      "name": "アズパートナーズ",
+      "shares": 1,
+      "price": 1858,
+      "cost": 1858,
+      "category": "core"
+    },
+    {
       "ticker": "3010",
       "name": "ポラリス・ホールディ",
-      "shares": 1,
+      "shares": 9,
       "price": 195,
-      "cost": 195,
+      "cost": 1755,
       "category": "core"
     },
     {
       "ticker": "166A",
       "name": "タスキホールディング",
-      "shares": 2,
+      "shares": 1,
       "price": 971,
-      "cost": 1942,
-      "category": "satellite_b"
+      "cost": 971,
+      "category": "satellite_a"
+    },
+    {
+      "ticker": "168A",
+      "name": "イタミアート",
+      "shares": 1,
+      "price": 946,
+      "cost": 946,
+      "category": "satellite_a"
     }
   ]
 }
