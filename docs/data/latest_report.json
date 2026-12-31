@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "version": "v3",
   "macro": {
     "macro_score": 71.0,
@@ -373,9 +373,9 @@
       "market_cap": 75.0,
       "financial_score": 59.1,
       "trend_score": 16.5,
-      "sentiment_score": 45.0,
+      "sentiment_score": 45.2,
       "industry_bonus": 44.6,
-      "total_score": 77.3,
+      "total_score": 77.39999999999999,
       "rev_trend": "up",
       "op_trend": "up",
       "vgap_score": 88.7,
@@ -490,7 +490,7 @@
       "market_cap": 14.0,
       "financial_score": 53.0,
       "trend_score": 64.8,
-      "sentiment_score": 52.5,
+      "sentiment_score": 52.4,
       "industry_bonus": 27.5,
       "total_score": 100,
       "rev_trend": "up",
