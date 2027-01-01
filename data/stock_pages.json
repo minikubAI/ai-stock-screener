@@ -45,14 +45,14 @@
     "path": "stocks/2288.html"
   },
   {
+    "ticker": "5110",
+    "name": "住友ゴム工業",
+    "path": "stocks/5110.html"
+  },
+  {
     "ticker": "2304",
     "name": "ＣＳＳホールディングス",
     "path": "stocks/2304.html"
-  },
-  {
-    "ticker": "1847",
-    "name": "イチケン",
-    "path": "stocks/1847.html"
   },
   {
     "ticker": "211A",
@@ -60,9 +60,9 @@
     "path": "stocks/211A.html"
   },
   {
-    "ticker": "5110",
-    "name": "住友ゴム工業",
-    "path": "stocks/5110.html"
+    "ticker": "1847",
+    "name": "イチケン",
+    "path": "stocks/1847.html"
   },
   {
     "ticker": "6505",
@@ -85,19 +85,24 @@
     "path": "stocks/1379.html"
   },
   {
-    "ticker": "2924",
-    "name": "イフジ産業",
-    "path": "stocks/2924.html"
-  },
-  {
     "ticker": "1964",
     "name": "中外炉工業",
     "path": "stocks/1964.html"
   },
   {
+    "ticker": "2924",
+    "name": "イフジ産業",
+    "path": "stocks/2924.html"
+  },
+  {
     "ticker": "1434",
     "name": "ＪＥＳＣＯホールディングス",
     "path": "stocks/1434.html"
+  },
+  {
+    "ticker": "166A",
+    "name": "タスキホールディングス",
+    "path": "stocks/166A.html"
   },
   {
     "ticker": "168A",
@@ -143,10 +148,5 @@
     "ticker": "7162",
     "name": "アストマックス",
     "path": "stocks/7162.html"
-  },
-  {
-    "ticker": "8136",
-    "name": "サンリオ",
-    "path": "stocks/8136.html"
   }
 ]
